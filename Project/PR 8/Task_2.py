@@ -18,4 +18,4 @@ s = Student.from_string("Аня,20")
 print(s.name, s.age)
 print(Student.is_adult(20))
 print(s.is_adult(s.age))
-print(Student.is_adult(16))
+print(Student.is_adult(16))1
