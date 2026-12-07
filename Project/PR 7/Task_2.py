@@ -29,4 +29,4 @@ car = Car("Toyota Camry", 2022, "бензин")
 moto = Motorcycle("Yamaha MT-07", 2021, 689)
 
 print(car.info())
-print(moto.info())
+print(moto.info())1
