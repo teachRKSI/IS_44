@@ -25,4 +25,4 @@ num2_str = input("Введите второе число: ")
 
 num1 = float(num1_str)
 num2 = float(num2_str)
-print(f"Сумма чисел: {num1 + num2}")
+print(f"Сумма чисел: {num1 + num2}")1
