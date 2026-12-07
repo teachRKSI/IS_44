@@ -25,7 +25,6 @@ class Motorcycle(Vehicle):
         return f"{super().info()}, объем двигателя: {self.engine_volume} см³"
 
 
-# Проверка работы
 car = Car("Toyota Camry", 2022, "бензин")
 moto = Motorcycle("Yamaha MT-07", 2021, 689)
 
