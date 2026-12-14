@@ -1,0 +1,3 @@
+id,login,password,full_name,role_id
+1,admin,1234,Смирнов Алексей Петрович,1
+2,manager,1234,Кузнецова Елена Сергеевна,2
