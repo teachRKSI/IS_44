@@ -1,0 +1,40 @@
+QWidget {
+    font: 10pt "Segoe UI";
+    color: #233449;
+    background: #f3f6fa;
+}
+QLabel#heading {
+    font-size: 18pt;
+    font-weight: bold;
+    padding: 6px 0;
+}
+QPushButton, QLineEdit, QComboBox, QDateEdit {
+    padding: 7px 10px;
+    background: white;
+    border: 1px solid #becbda;
+    border-radius: 5px;
+}
+QLineEdit:hover, QComboBox:hover, QDateEdit:hover,
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border-color: #2164a2;
+}
+QPushButton {
+    background: #235a88;
+    border-color: #235a88;
+    color: white;
+}
+QPushButton:hover { background: #3276ae; }
+QPushButton:pressed { background: #183f60; }
+QTableWidget, QComboBox QAbstractItemView {
+    background: white;
+    gridline-color: #e2e8ef;
+    selection-background-color: #cce5ff;
+    selection-color: #152c45;
+}
+QHeaderView::section, QTabBar::tab {
+    background: #e3ebf4;
+    border: none;
+    padding: 7px 12px;
+}
+QTabBar::tab:selected { background: white; }
+QTableWidget::item { padding: 3px; }

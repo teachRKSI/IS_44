@@ -1,0 +1,3 @@
+id,login,password,full_name,role_id
+1,manager,1234,Петрова Анна Сергеевна,2
+2,admin,1234,Иванов Павел Андреевич,3
