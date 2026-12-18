@@ -1,0 +1,4 @@
+﻿id,login,password,full_name,role_id
+1,manager,manager123,Иванов Иван Иванович,2
+2,operator,operator123,Петров Пётр Петрович,2
+3,admin,admin123,Администратор системы,3

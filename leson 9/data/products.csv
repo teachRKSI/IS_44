@@ -1,0 +1,9 @@
+id,title,category_id,price,stock,discount,image_path
+1,Мастер и Маргарита,1,890.00,12,0,images/master.jpg
+2,Преступление и наказание,1,750.50,8,5,images/crime.jpg
+3,Дюна,2,1200.00,0,0,images/dune.jpg
+4,Пикник у обочины,2,640.00,15,10,images/picnic.jpg
+5,Ведьмак меч предназначения,3,560.00,7,13,images/witcher.jpg
+6,Шерлок Холмс: полное собрание,3,1450.00,3,17,images/holmes.jpg
+7,Краткая история времени,4,980.00,5,0,images/shortime.jpg
+8,Чистый код,4,1100.00,10,20,
